@@ -1,20 +1,8 @@
 # LOVE20
 
-> LOVE20 是一个开源的去中心化社群铸币协议。本文件是 love20bsc.github.io 的机器可读入口，只做索引；正文与完整链接列表以文档站的 llms.txt 为准。
+> LOVE20 是一个开源的去中心化社群铸币协议。
 
 ## 协议文档
 
-- [协议文档站](https://love20bsc.github.io/docs/): 协议结构、常用阅读路径和开发者入口。
-- [文档索引（llms.txt）](https://love20bsc.github.io/docs/llms.txt): 社区向说明、开发规格、白皮书与文档地图的完整列表。
-
-## 代码与规格
-
-- [Core](https://github.com/LOVE20BSC/core): 成员身份、质押、治理、激励和发射规则。
-- [Action](https://github.com/LOVE20BSC/action): 社群行动框架、参与、验证和奖励分配。
-- [Group Chat](https://github.com/LOVE20BSC/group-chat): 链上群聊、发言、管理与治理封禁。
-- [Compatibility](https://github.com/LOVE20BSC/compatibility): 外部 DEX 依赖的兼容条件与验证方法。
-- [Matt-Gov](https://github.com/LOVE20BSC/matt-gov): 跨仓领域上下文、工程约定和文档地图。
-
-## 说明
-
-协议页面说明公开规则，开发规格记录模块级预期行为，代码仓保存实现、接口与测试。分析当前协议行为时，以目标代码仓及其锁定依赖的源码为准，并用测试核对边界条件；规划中的行为须明确标注状态。
+- [协议首页](https://love20bsc.github.io/docs/): 入门导读、参与规则、设计与实践、开发与核验入口。
+- [完整文档索引](https://love20bsc.github.io/docs/llms.txt): 公开说明、开发规格、白皮书、源码与接口。
